@@ -1,0 +1,13 @@
+{
+  "name": "audio-player-oop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "description": "Цель — реализовать аудиоплеер на чистом JS/HTML/CSS с использованием классов, инкапсуляции, композиций и паттернов (Стратегия, Наблюдатель через `EventTarget`). Без фреймворков, без `innerHTML`, только DOM API.",
+  "main": "server.js",
+  "author": "",
+  "license": "ISC"
+}
